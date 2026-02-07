@@ -1,163 +1,132 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
-<html xmlns="http://www.w3.org/1999/xhtml">
+<!DOCTYPE html>
+<html lang="en">
   <head>
-    <link rel="stylesheet" type="text/css" href="style.css" />
-    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=9" />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Song XIE</title>
-    <script type="text/javascript">
-
-      var _gaq = _gaq || [];
-      _gaq.push(['_setAccount', 'UA-27315159-1']);
-      _gaq.push(['_trackPageview']);
-
-      (function() {
-      var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
-      ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
-      var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
-      })();
-
-    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <div id="header">
-      <div id="header_container">
-        <div id="title">
-          <a href="http://xiesong.me">Song XIE</a>
+    <div class="site-container">
+      <nav class="site-nav">
+        <div class="nav-name">
+          <a href="/">Song XIE</a>
         </div>
-        <div class="fixed"></div>
-        <ul id="menubar">
-          <li class="page_item"><a href="http://xiesong.me/resume.html">Resume</a></li>
-          <!-- <li class="page_item"><a href="contact.html">Contact</a></li> -->
-          <!-- <li class="page_item"><a href="research.html">Research</a></li> -->
-          <li class="current_page_item"><a href="http://xiesong.me">Home</a></li>
+        <ul class="nav-links">
+          <li><a href="/" class="active">Home</a></li>
+          <li><a href="/resume.html">Resume</a></li>
+          <li><a href="https://github.com/aifreedom">GitHub</a></li>
         </ul>
-      </div>
-    </div>
+      </nav>
 
-    <div id="container">
-      <div id="content">
-        <div id="main">
-	      <div class="entry">
-            <h1>About Me</h1>
-            <p>A senior college student grounded solidly in the basis
-              of computer science at
-              <a href="http://www.hust.edu.cn">Huazhong University of
-		        Science and Technology</a>(HUST) in Wuhan, China, I
-	          love
-              <strong>Computer Science</strong>,
-              <strong>Algorithms</strong>, <strong>Artificial
-                Intelligence</strong>, <strong>Mathematics</strong>,
-              <strong>Logic</strong>, <strong>Physics</strong>,
-              and <strong>Critical Thinking</strong>.</p>
-	        
-	        <p>My participation in various academic activities in high
-	          school and college stimulated my interests in algorithms
-	          and mathematics. I won the first prize in 
-	          <a href="http://en.wikipedia.org/wiki/National_Olympiad_in_Informatics,_China">National
-	            Olympiad in Informatics in Province</a>(NOIP) in high
-	          school, which qualified me to be admitted by HUST
-	          exempted from
-	          the <a href="http://en.wikipedia.org/wiki/National_Higher_Education_Entrance_Examination">National
-	            Higher University Entrance Examination</a>. And I won
-	          a Bronze Medal
-	          in <a href="http://en.wikipedia.org/wiki/ACM_International_Collegiate_Programming_Contest">ACM-International
-	            Collegiate Programming Contest</a>(ACM-ICPC) and a
-	          Honorable Mention
-	          in <a href="http://en.wikipedia.org/wiki/Mathematical_Contest_in_Modeling">Mathematical
-	            Contest in Modeling</a>(MCM). And I am the leader of
-	          my team in both of the contests.</p>
+      <main>
+        <section class="hero">
+          <h1>Song XIE</h1>
+          <p class="subtitle">
+            Frontend software engineer with a background in algorithms,
+            systems programming, and AI. Building interfaces that are
+            fast, accessible, and well-crafted.
+          </p>
+        </section>
 
-	        <p><a href="http://en.wikipedia.org/wiki/Linux">Linux</a>
-	          was my major operating system, until I switched
-	          to <a href="http://en.wikipedia.org/wiki/Mac_os_x">Mac
-	            OS X</a> recently. I am impressed by
-	          its <a href="http://www.gnu.org/philosophy/linux-gnu-freedom.html">Philosophy
-	            of Freedom</a>.
-	          And <a href="http://aifreedom.com/tag/linux">my notes
-	            about Linux</a> can be found on my blog.</p>
-
-	        <p><a href="http://www.gnu.org/s/emacs/">Emacs</a> is my
-	          favourable text editor, and I
-	          write <a href="http://en.wikipedia.org/wiki/Emacs_lisp">Emacs
-	            Lisp</a>. And I also
-	          organized <a href="http://aifreedom.com/tag/emacs">my
-	            experience about Emacs</a> on my blog.</p>
-
-	        <p>While C/C++ is my "mother
-	          tongue", <a href="http://www.python.org">Python</a> is
-	          now my daily language. I have initiated several projects
-	          in
-	          Python: <ul>
-		        <li><a href="https://github.com/aifreedom/PyIagno">PyIagno</a>
-		          –
-		          a <a href="http://en.wikipedia.org/wiki/Reversi">Reversi</a>
-		          Game, my first project
-		          on <a href="http://github.com">github</a>;</li>
-		        <li>A <a href="https://github.com/aifreedom/HUST-OS-Course-Project/tree/master/src/task3">system
-		            monitor for Linux</a>
-		          using <a href="http://sourceforge.net/apps/trac/pygtkmvc/wiki">pygtkmvc</a>
-		          as the GUI framework;</li>
-		        <li>A Web Service deployed on <a href="https://code.google.com/appengine/">Google
-	                App Engine</a> for BookAddict – an Windows Phone 7 app
-	              providing book information by scanning barcode.</li>
-	          </ul>
-	        </p>
-
-            <p>I use <a href="http://www.latex-project.org/">LaTeX</a>
-              to typeset my papers and documents.
-              My <a href="http://home.xiesong.me/~aifreedom/CV.Song.XIE.pdf">CV</a>
-              is typeset by LaTeX with the help
-              of <a href="http://www.ctan.org/tex-archive/macros/latex/contrib/moderncv">moderncv</a>.
-              You can check out my articles (in Chinese)
-              on <a href="http://aifreedom.com/technology/153">how to
-                configure LaTeX</a> and
-              <a href="http://aifreedom.com/tag/macro-packages">introductions
-                to several widely used LaTeX macro packages</a> on my
-              blog.</p>
-
-	        <p>After three years of studying computer science, I
-	          realized that it is Artificial Intelligence that
-	          attracts me more than any other field in computer
-	          science, because I have long admired those
-	          who <a href="http://www-formal.stanford.edu/jmc/whatisai/node1.html">make
-	            intelligent machines</a>. So, I am now applying for
-	          graduate stydies in Artificial Intelligence.</p>
-	        <!-- <h1>Research Interests</h1> -->
-	        <!-- <p>Artificial Intelligence, Machine learning</p> -->
-            <h1>Profiles</h1>
-            <ul>
-              <li>Twitter: <a href="http://twitter.com/aifreedom">http://twitter.com/aifreedom</a></li>
-              <li>Facebook: <a href="https://www.facebook.com/aifreedom">https://www.facebook.com/aifreedom</a></li>
-	          <li>LinkedIn: <a href="http://cn.linkedin.com/in/songxie">http://cn.linkedin.com/in/songxie</a></li>
-	          <li>Github: <a href="https://github.com/aifreedom">https://github.com/aifreedom</a></li>
-	          <li>StackOverflow: <a href="http://stackoverflow.com/users/622845/aifreedom">http://stackoverflow.com/users/622845/aifreedom</a></li>
-	          <li>SlideShare: <a href="http://www.slideshare.net/aifreedom">http://www.slideshare.net/aifreedom</a></li>
-            </ul>
-            
-	        <p>&nbsp;</p>
-	        <p>&nbsp;</p>
+        <section class="section">
+          <h2 class="section-title">About</h2>
+          <div class="about-content">
+            <p>
+              I studied Computer Science at
+              <a href="http://www.hust.edu.cn"
+                >Huazhong University of Science and Technology</a
+              >
+              (HUST), where I developed a strong foundation in algorithms
+              and systems. I won gold in NOIP, bronze in ACM-ICPC, and an
+              honorable mention in MCM.
+            </p>
+            <p>
+              I interned at Microsoft Research Asia, where I built mobile
+              clients for vertical search engines. My interests span from
+              low-level systems to polished user interfaces &mdash; I care
+              about the entire stack, but especially the part users see and
+              interact with.
+            </p>
+            <p>
+              I work primarily on Linux and macOS, and I'm a long-time Emacs
+              user. I enjoy working with modern frontend tooling and care deeply
+              about performance, accessibility, and clean code.
+            </p>
           </div>
-	    </div>
-      </div>
-      <div id="sidebar">
-        <p><img src="img/Song.XIE.jpg" width="256px" height="382px" /></p>
-	    
-	    <h1>Email:</h1>
-	    <p><img src="img/1322420261-78.gif"
-		        alt="" style="height: " /></p>
+        </section>
 
-	    <h1>Blog:</h1>
-	    <p><a href="http://aifreedom.com">http://aifreedom.com</a>
+        <section class="section">
+          <h2 class="section-title">Projects</h2>
+          <div class="project-list">
+            <div class="project-item">
+              <h3>
+                <a href="https://github.com/aifreedom/PyIagno">PyIagno</a>
+              </h3>
+              <p class="project-desc">
+                A Reversi game with AI opponent. GUI built in Python, game
+                engine in C, bridged via SWIG.
+              </p>
+              <div class="project-tech">
+                <span>Python</span>
+                <span>C</span>
+                <span>SWIG</span>
+              </div>
+            </div>
+            <div class="project-item">
+              <h3>
+                <a
+                  href="https://github.com/aifreedom/HUST-OS-Course-Project/tree/master/src/task3"
+                  >Linux System Monitor</a
+                >
+              </h3>
+              <p class="project-desc">
+                A system monitor for Linux that reads /proc for real-time
+                metrics, with a PyGTK and PyCairo GUI.
+              </p>
+              <div class="project-tech">
+                <span>Python</span>
+                <span>PyGTK</span>
+                <span>PyCairo</span>
+              </div>
+            </div>
+            <div class="project-item">
+              <h3>BookAddict</h3>
+              <p class="project-desc">
+                A Windows Phone app providing book information via barcode
+                scanning, backed by a Django web service on Google App Engine.
+              </p>
+              <div class="project-tech">
+                <span>Django</span>
+                <span>Python</span>
+                <span>Google App Engine</span>
+              </div>
+            </div>
+          </div>
+        </section>
 
-	      <h1>Mailing Address:</h1>
-	    <p>
-	      Qinyuan Student Dorm 11-429#<br/>
-	      1037 Luoyu Road, Wuhan<br/>
-	      P.R.China, 430074
-	    </p>
-        </div>
-      </div>
+        <section class="section">
+          <h2 class="section-title">Links</h2>
+          <div class="social-links">
+            <a href="https://github.com/aifreedom">GitHub</a>
+            <a href="https://linkedin.com/in/songxie">LinkedIn</a>
+            <a href="https://stackoverflow.com/users/622845/aifreedom"
+              >Stack Overflow</a
+            >
+            <a href="https://twitter.com/aifreedom">Twitter</a>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p>&copy; Song XIE</p>
+      </footer>
     </div>
   </body>
 </html>
